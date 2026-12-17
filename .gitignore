@@ -37,3 +37,7 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+### Tool caches ###
+.v2c/
+.video_agent/
